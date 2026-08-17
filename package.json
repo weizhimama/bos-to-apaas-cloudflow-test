@@ -1,0 +1,16 @@
+{
+  "name": "bos-to-apaas-cloudflow-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "End-to-end CloudFlow OpenAPI test for migrating BOS files to Baidu Netdisk aPaaS.",
+  "type": "commonjs",
+  "scripts": {
+    "doctor": "node src/run-migration.js --doctor",
+    "dry-run": "node src/run-migration.js --dry-run",
+    "migration": "node src/run-migration.js",
+    "resume": "node src/run-migration.js --task-id"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
